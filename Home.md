@@ -9,11 +9,6 @@
   - Botlist senkronizasyonu
   - Otomatik peer discovery
 
-- **[SSL/TLS Setup](SSL-SETUP)** - Sertifika Kurulumu
-  - Self-signed certificate (test)
-  - Let's Encrypt (ücretsiz domain)
-  - Ücretli sağlayıcılar
-
 - **[API Reference](API-Reference)** - Tüm Endpoint'ler
   - Registry API
   - Node API
@@ -41,7 +36,7 @@
 
 ## 👤 Geliştirici
 
-**javav12** - Distributed Node Coordinator Projesi
+**javav12**
 
 ---
 
