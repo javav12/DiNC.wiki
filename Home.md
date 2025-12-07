@@ -1,43 +1,45 @@
-# DiNC - Distributed Node Coordinator
+# Home
 
-🎯 **Dağıtılmış sistem mimarisi, otomatik yük dengeleme ve P2P fallback sistemi.**
+Welcome to the **DiNC** (Dinc is Not Cloudflare) Wiki! 🎯
 
-## 📚 Dokümantasyon
+This is a comprehensive guide for the DiNC distributed system.
 
-- **[A_M_R (Attack Mode Request)](A_M_R)** - P2P Fallback Sistemi
-  - Registry düştüğünde node'lar P2P ağ kurar
-  - Botlist senkronizasyonu
-  - Otomatik peer discovery
+## 📚 Documentation Index
 
-- **[API Reference](API-Reference)** - Tüm Endpoint'ler
-  - Registry API
-  - Node API
-  - A_M_R API
+### Getting Started
+- [Quick Start Guide](Quick-Start)
+- [Installation](Installation)
+- [Configuration](Configuration)
 
-- **[Getting Started](Getting-Started)** - Hızlı Başlangıç
-  - Kurulum adımları
-  - İlk test
-  - Konfigürasyon
+### Architecture & Design
+- [System Architecture](Architecture)
+- [Components Overview](Components)
+- [Scoring System](Scoring-System)
 
-## 🚀 Özellikleri
+### Features
+- [Load Balancing](Load-Balancing)
+- [Redirect Loop Protection](Redirect-Loop-Protection)
+- [A_M_R: P2P Fallback System](A_M_R)
+- [API Reference](API-Reference)
 
-✅ **Dağıtılmış Mimari** - Go registry + Python nodes
-✅ **Otomatik Yük Dengeleme** - CPU eşiği bazlı yönlendirme
-✅ **P2P Fallback** - Registry DOWN → A_M_R mode
-✅ **Sağlık Kontrolü** - Heartbeat + Peer discovery
-✅ **Load Testing** - Async + Thread tabanlı
-✅ **CI/CD** - GitHub Actions workflow
+### Testing & Deployment
+- [Testing Guide](Testing)
+- [SSL/TLS Setup](SSL-Setup)
+- [GitHub Actions CI/CD](CI-CD)
 
-## 🔗 Bağlantılar
-
-- [GitHub Repository](https://github.com/javav12/DiNC)
-- [Issues](https://github.com/javav12/DiNC/issues)
-- [Releases](https://github.com/javav12/DiNC/releases)
-
-## 👤 Geliştirici
-
-**javav12**
+### Advanced Topics
+- [Performance Tuning](Performance)
+- [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
 
 ---
 
-**Dinc is Not Cloudflare** 🚀
+## 🚀 Quick Links
+
+- 📖 [README.md](https://github.com/javav12/DiNC#readme)
+- 🐛 [Issues](https://github.com/javav12/DiNC/issues)
+- 📝 [Discussions](https://github.com/javav12/DiNC/discussions)
+
+---
+
+**DiNC - Distributed Node Coordinator with P2P Fallback**
